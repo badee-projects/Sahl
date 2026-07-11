@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        try {
+            tailwind.config = {
+                darkMode: "class",
+                theme: {
+                    extend: {
+                        "colors": {
+                            "on-primary": "#ffffff",
+                            "tertiary-container": "#3394f2",
+                            "tertiary": "#0060a8",
+                            "surface-container-low": "#f3f4f5",
+                            "surface": "#f8f9fa",
+                            "on-tertiary-container": "#002b50",
+                            "outline": "#907067",
+                            "inverse-primary": "#ffb5a0",
+                            "primary-fixed": "#ffdbd1",
+                            "on-secondary": "#ffffff",
+                            "on-surface-variant": "#5b4039",
+                            "on-tertiary-fixed-variant": "#004881",
+                            "on-error": "#ffffff",
+                            "secondary-fixed-dim": "#bac7e1",
+                            "tertiary-fixed-dim": "#a2c9ff",
+                            "secondary-container": "#d6e3fe",
+                            "primary": "#FF5722", // Updated Branding Orange
+                            "navy": "#0B192C", // Added Branding Navy
+                            "on-secondary-fixed-variant": "#3a475c",
+                            "on-secondary-container": "#58657b",
+                            "on-tertiary-fixed": "#001c38",
+                            "surface-container-highest": "#e1e3e4",
+                            "primary-container": "#FF5722", // Updated Branding Orange
+                            "on-primary-container": "#ffffff",
+                            "error-container": "#ffdad6",
+                            "outline-variant": "#e4beb4",
+                            "on-secondary-fixed": "#0e1c2f",
+                            "error": "#ba1a1a",
+                            "on-tertiary": "#ffffff",
+                            "on-primary-fixed-variant": "#862200",
+                            "surface-bright": "#f8f9fa",
+                            "inverse-on-surface": "#f0f1f2",
+                            "surface-dim": "#d9dadb",
+                            "on-background": "#0B192C", // Updated Branding Navy
+                            "secondary": "#525f75",
+                            "tertiary-fixed": "#d3e4ff",
+                            "surface-container-lowest": "#ffffff",
+                            "on-error-container": "#93000a",
+                            "on-surface": "#0B192C", // Updated Branding Navy
+                            "on-primary-fixed": "#3b0900",
+                            "primary-fixed-dim": "#ffb5a0",
+                            "secondary-fixed": "#d6e3fe",
+                            "surface-tint": "#FF5722",
+                            "surface-variant": "#e1e3e4",
+                            "inverse-surface": "#0B192C", // Updated Branding Navy
+                            "surface-container-high": "#e7e8e9",
+                            "surface-container": "#edeeef",
+                            "background": "#ffffff"
+                        },
+                        "borderRadius": {
+                            "DEFAULT": "0.25rem",
+                            "lg": "0.5rem",
+                            "xl": "0.75rem",
+                            "full": "9999px"
+                        },
+                        "spacing": {
+                            "stack-lg": "2rem",
+                            "stack-sm": "0.5rem",
+                            "stack-md": "1rem",
+                            "gutter": "1.5rem",
+                            "margin-mobile": "1rem",
+                            "margin-desktop": "2rem",
+                            "container-max-width": "1200px"
+                        },
+                        "fontFamily": {
+                            "display-lg": ["IBM Plex Sans Arabic"],
+                            "headline-md": ["IBM Plex Sans Arabic"],
+                            "label-lg": ["IBM Plex Sans Arabic"],
+                            "headline-lg": ["IBM Plex Sans Arabic"],
+                            "headline-lg-mobile": ["IBM Plex Sans Arabic"],
+                            "body-lg": ["IBM Plex Sans Arabic"],
+                            "headline-sm": ["IBM Plex Sans Arabic"],
+                            "body-md": ["IBM Plex Sans Arabic"]
+                        },
+                        "fontSize": {
+                            "display-lg": ["48px", {"lineHeight": "60px", "fontWeight": "700"}],
+                            "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                            "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                            "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                            "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                            "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                            "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                            "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                        }
+                    },
+                },
+            }
+        } catch (_e) {}
+    </script>
+<meta charset="utf-8"/>
+</head>
+<body class="bg-background font-body-md text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="bg-white/90 docked full-width top-0 sticky backdrop-blur-md border-b border-outline-variant/30 shadow-sm flex justify-between items-center px-margin-desktop h-16 w-full z-50">
+<div class="flex items-center gap-8">
+<span class="text-headline-md font-headline-md font-bold text-primary">Sahl</span>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-primary font-bold border-b-2 border-primary font-label-lg text-label-lg hover:text-primary-container transition-colors" href="#home">الرئيسية</a>
+<a class="text-navy font-medium font-label-lg text-label-lg hover:text-primary transition-colors" href="#about">من نحن</a>
+<a class="text-navy font-medium font-label-lg text-label-lg hover:text-primary transition-colors" href="#features">المميزات</a>
+<a class="text-navy font-medium font-label-lg text-label-lg hover:text-primary transition-colors" href="#gallery">المعرض</a>
+<a class="text-navy font-medium font-label-lg text-label-lg hover:text-primary transition-colors" href="#faq">الأسئلة الشائعة</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="bg-primary text-white px-6 py-2 rounded-full font-label-lg text-label-lg hover:opacity-90 transition-all active:scale-95">تحميل التطبيق</button>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative overflow-hidden pt-20 pb-32 bg-white" id="home">
+<div class="max-w-[1200px] mx-auto px-margin-desktop flex flex-col md:flex-row items-center gap-16">
+<div class="flex-1 text-right">
+<h1 class="font-display-lg text-display-lg text-navy mb-6 leading-tight">
+                    تعلم بذكاء... <br/>
+<span class="text-primary">افهم ببساطة</span> 📚✨
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-xl">
+                    منصة "سهل" التعليمية المدعومة بالذكاء الاصطناعي لتبسيط قواعد اللغة العربية لطلاب الصف العاشر. نؤمن بأن العلم يجب أن يكون ممتعاً ومتاحاً للجميع.
+                </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary text-white px-8 py-4 rounded-full font-label-lg text-label-lg shadow-lg hover:opacity-90 transition-all flex items-center gap-2">
+<span class="material-symbols-outlined">download</span>
+                        تحميل التطبيق
+                    </button>
+<button class="bg-white border-2 border-navy text-navy px-8 py-4 rounded-full font-label-lg text-label-lg hover:bg-surface-container transition-all flex items-center gap-2">
+<span class="material-symbols-outlined">grid_view</span>
+                        عرض المشروع
+                    </button>
+</div>
+</div>
+<div class="flex-1 relative">
+<div class="relative z-10 w-full max-w-md mx-auto aspect-[9/19] rounded-[3rem] overflow-hidden shadow-2xl border-[12px] border-navy bg-navy">
+<img alt="App Screenshot 1" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfzHX8xoBawOpJpdjjVmgGvI0tvuIq3MbtSRRmdxgBGIaH212B4aKpTmop_aV50JLMO28yZBp7lWndlN6AqOMI3ZfbanoZFO1jkwomicQpAhZU3eLJpg-nIMyZ_3VYYLzUz_Y2gJIOe1I888j4LmlAcDQ8tBT8HLqtx3rSY4L7Vka_7k1uGar8Jmc5AhJlnHjf1kE8iH3e5eh1WXpzQy3ih3_nZ04ZY1jZSSFVkv5nCIr4-Yz-aBFC41TVTFfb5roeyGgR9VQswrM"/>
+</div>
+<!-- Decorative Elements -->
+<div class="absolute -top-6 -right-6 w-24 h-24 bg-primary rounded-full blur-3xl opacity-20 animate-pulse"></div>
+<div class="absolute -bottom-10 -left-10 w-40 h-40 bg-navy rounded-full blur-3xl opacity-10"></div>
+</div>
+</div>
+</section>
+<!-- About & Problem/Solution -->
+<section class="py-24 bg-surface" id="about">
+<div class="max-w-[1200px] mx-auto px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-navy mb-4">لماذا اخترنا "سهل"؟</h2>
+<div class="w-20 h-1.5 bg-primary mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="order-2 md:order-1">
+<div class="bg-white p-8 rounded-2xl mb-6 shadow-sm border border-outline-variant/30">
+<div class="flex items-start gap-4">
+<div class="bg-error/10 p-3 rounded-xl text-error">
+<span class="material-symbols-outlined">warning</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-navy mb-2">التحدي</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                                    يواجه طلاب الصف العاشر صعوبة كبيرة في استيعاب قواعد النحو والصرف، مما يؤدي إلى تراكم الفجوات التعليمية وزيادة القلق الدراسي.
+                                </p>
+</div>
+</div>
+</div>
+<div class="bg-primary/5 p-8 rounded-2xl border border-primary/20">
+<div class="flex items-start gap-4">
+<div class="bg-primary p-3 rounded-xl text-white">
+<span class="material-symbols-outlined">auto_awesome</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">الحل الذكي</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                                    استخدام تقنيات الذكاء الاصطناعي لتحويل القواعد المعقدة إلى شروحات تفاعلية مبسطة، وتوفير مساعد شخصي ذكي يجيب على تساؤلات الطلاب فوراً.
+                                </p>
+</div>
+</div>
+</div>
+</div>
+<div class="order-1 md:order-2">
+<h3 class="font-headline-md text-headline-md text-navy mb-6">من هو "سهل"؟</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+                        مشروع تعليمي ريادي أسسه <span class="font-bold text-navy">محمد سليمان</span> تحت إشراف منصة <span class="font-bold text-primary">بديع</span>. نهدف إلى جعل اللغة العربية لغة حية وممتعة، متجاوزين الطرق التقليدية في التلقين إلى الفهم الحقيقي.
+                    </p>
+<ul class="space-y-4">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-navy">منهجية مبسطة تعتمد على الخرائط الذهنية.</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-navy">تخصيص التعلم بناءً على مستوى كل طالب.</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md text-navy">بيئة تعليمية محفزة خالية من التعقيد.</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Features & Benefits - Bento Grid -->
+<section class="py-24 bg-white" id="features">
+<div class="max-w-[1200px] mx-auto px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-navy mb-4">ماذا يقدم لك التطبيق؟</h2>
+<p class="text-on-surface-variant">أدوات تعليمية متكاملة مصممة بعناية</p>
+</div>
+<div class="grid grid-cols-12 gap-6">
+<!-- Bento Item 1: Large Feature -->
+<div class="col-span-12 md:col-span-8 bg-navy p-10 rounded-3xl text-white flex flex-col justify-between group overflow-hidden relative">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-primary text-4xl mb-4" style="font-variation-settings: 'FILL' 1;">psychology</span>
+<h3 class="font-headline-md text-headline-md mb-4">مساعد الذكاء الاصطناعي</h3>
+<p class="font-body-md opacity-80 max-w-md">
+                            اسأل أي سؤال في النحو والصرف، واحصل على إجابة فورية مع أمثلة توضيحية بأسلوب بسيط يحاكي لغة الطلاب.
+                        </p>
+</div>
+<div class="absolute -bottom-10 -left-10 w-64 h-64 opacity-10 group-hover:scale-110 transition-transform duration-500">
+<span class="material-symbols-outlined text-[120px] text-white">smart_toy</span>
+</div>
+</div>
+<!-- Bento Item 2: Square -->
+<div class="col-span-12 md:col-span-4 bg-primary p-10 rounded-3xl text-white flex flex-col items-center justify-center text-center group">
+<span class="material-symbols-outlined text-5xl mb-4 group-hover:scale-125 transition-transform" style="font-variation-settings: 'FILL' 1;">sports_esports</span>
+<h3 class="font-headline-sm text-headline-sm mb-2">ألعاب تعليمية</h3>
+<p class="font-label-lg opacity-90">تعلم من خلال اللعب والتنافس مع زملائك.</p>
+</div>
+<!-- Bento Item 3: Square -->
+<div class="col-span-12 md:col-span-4 bg-white p-8 rounded-3xl shadow-sm border border-navy/10 flex flex-col gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">quiz</span>
+<h3 class="font-headline-sm text-headline-sm text-navy">اختبارات تفاعلية</h3>
+<p class="font-body-md text-on-surface-variant">اختبارات دورية لقياس تقدمك مع تحليل دقيق لنقاط القوة والضعف.</p>
+</div>
+<!-- Bento Item-->
+<div class="col-span-12 md:col-span-8 bg-surface-container-low p-8 rounded-3xl border border-outline-variant/20 flex flex-col md:flex-row gap-8 items-center">
+<div class="flex-1">
+<span class="material-symbols-outlined text-navy text-3xl mb-2">picture_as_pdf</span>
+<h3 class="font-headline-sm text-headline-sm text-navy mb-2">ملخصات PDF</h3>
+<p class="font-body-md text-on-surface-variant">تحميل ملخصات شاملة ومركزة لكل وحدة دراسية، جاهزة للطباعة والمراجعة السريعة.</p>
+</div>
+<div class="flex-1 flex gap-2 overflow-hidden opacity-30">
+<div class="w-16 h-20 bg-navy/20 rounded shadow-sm"></div>
+<div class="w-16 h-20 bg-navy/20 rounded shadow-sm -mt-2"></div>
+<div class="w-16 h-20 bg-navy/20 rounded shadow-sm -mt-4"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- App Preview & Gallery -->
+<section class="py-24 bg-navy text-white" id="gallery">
+<div class="max-w-[1200px] mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8 text-right">
+<div>
+<h2 class="font-headline-lg text-headline-lg mb-4 text-primary">معرض التطبيق</h2>
+<p class="opacity-70">نظرة سريعة على واجهات "سهل" التعليمية</p>
+</div>
+<div class="flex gap-4">
+<button class="p-3 rounded-full border border-white/20 hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="p-3 rounded-full border border-white/20 hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+<!-- App Screen 1 -->
+<div class="aspect-[9/19] rounded-2xl overflow-hidden shadow-xl border border-white/10 group bg-white/5">
+<img alt="App Screen 1" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfzHX8xoBawOpJpdjjVmgGvI0tvuIq3MbtSRRmdxgBGIaH212B4aKpTmop_aV50JLMO28yZBp7lWndlN6AqOMI3ZfbanoZFO1jkwomicQpAhZU3eLJpg-nIMyZ_3VYYLzUz_Y2gJIOe1I888j4LmlAcDQ8tBT8HLqtx3rSY4L7Vka_7k1uGar8Jmc5AhJlnHjf1kE8iH3e5eh1WXpzQy3ih3_nZ04ZY1jZSSFVkv5nCIr4-Yz-aBFC41TVTFfb5roeyGgR9VQswrM"/>
+</div>
+<!-- App Screen 2 -->
+<div class="aspect-[9/19] rounded-2xl overflow-hidden shadow-xl border border-white/10 group bg-white/5">
+<img alt="App Screen 2" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-aCyCA0djuSl9ASE9apjagzZy42BwolYrQK26o5Ib-ZEzHEc7dBHfwm0p-ENipdnSb2P7oVnpXN5HlKq8XOkzRYduSCJ_5gT1WBF5LSR-28JguMzCbWiZfU-c5NIFLz6DZvibb6921cGN_Ipph4KCv-prZU4fRJkLxw3Uey7wg9xz0VgNkD9OGP--knwfGdqUB7G-xv-kBBkDmpXzMs8_cSMxGUV8BRRTZ3irwwDTsThQkpd64nHg6wE5h7TzEqt2ERjDMBJuK0E"/>
+</div>
+<!-- App Screen 3 -->
+<div class="aspect-[9/19] rounded-2xl overflow-hidden shadow-xl border border-white/10 group bg-white/5">
+<img alt="App Screen 3" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlE8J3pPeqXVNZ_YfNFU_IZEcpB2Dbhi6s_8IEbidnlVwG4M3wy_cjgVj2HjiSbTFFC8C_HFuzWi_9058PbfxSRPLGugnCsyDiyd-xaVwfCjQbv0Y56eOLV_BKS1z9NAjFjnZPYy-pkoOFgfFoVbsu3qPnl4Ks2tbvIyLqLElcbmKScp2Hv_uyfZh_k60d28ltLpqKypxiDrhFhzGYzDnih9BO9PpZ0sBK1EVSqjY0v33QULE2gq5Qxfz5E7f8kwAatFVs-Nzohk4"/>
+</div>
+<!-- App Screen 4 -->
+<div class="aspect-[9/19] rounded-2xl overflow-hidden shadow-xl border border-white/10 group bg-white/5">
+<img alt="App Screen 4" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXmxHr0rbVh2VvaKLhCLHr2TS-yz_whfdRyJtcPGQbjGdmcuAGesz7jYVqQqvXhUrnJB9ERrPP6_szBEQhRLXg5XSocAbGNO1lBwtSAu4Me92SpC8iu58MTbLYUubvIW_6rmG4Kz-N4A0-7ADk7-Irl1HkP6CRCPEbDCjIKvRRnctR0JCskJiSkgsm0Q8FmndGQP29Qhap_VhYFFQFcX_sR6HUulkHkGWQwI99kEcQJwU8kQ0Y4XJOdfkkryg9r9p-b_Z3RqY2j2U"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Statistics -->
+<section class="py-20 bg-white">
+<div class="max-w-[1200px] mx-auto px-margin-desktop">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+<div>
+<span class="block text-4xl md:text-5xl font-bold text-primary mb-2">50+</span>
+<span class="text-navy font-medium">درس مبسط</span>
+</div>
+<div>
+<span class="block text-4xl md:text-5xl font-bold text-primary mb-2">200+</span>
+<span class="text-navy font-medium">اختبار تفاعلي</span>
+</div>
+<div>
+<span class="block text-4xl md:text-5xl font-bold text-primary mb-2">1.5K</span>
+<span class="text-navy font-medium">طالب مستفيد</span>
+</div>
+<div>
+<span class="block text-4xl md:text-5xl font-bold text-primary mb-2">100%</span>
+<span class="text-navy font-medium">محتوى معتمد</span>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="py-24 bg-surface" id="faq">
+<div class="max-w-[800px] mx-auto px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-navy mb-4">الأسئلة الشائعة</h2>
+<p class="text-on-surface-variant">كل ما تود معرفته عن منصة سهل</p>
+</div>
+<div class="space-y-4">
+<!-- FAQ Item 1 -->
+<div class="accordion-item border border-outline-variant/30 rounded-2xl overflow-hidden bg-white shadow-sm">
+<button class="w-full p-6 text-right flex justify-between items-center focus:outline-none" onclick="toggleAccordion(this)">
+<span class="font-headline-sm text-headline-sm text-navy">هل التطبيق مجاني بالكامل؟</span>
+<span class="material-symbols-outlined arrow-icon transition-transform text-primary">expand_more</span>
+</button>
+<div class="accordion-content px-6 overflow-hidden max-h-0 transition-all duration-300">
+<p class="pb-6 font-body-md text-on-surface-variant">نعم، تهدف منصة سهل في مرحلتها الحالية إلى تقديم محتوى تعليمي مجاني لدعم طلاب الصف العاشر، مع إمكانية إضافة ميزات متقدمة لاحقاً.</p>
+</div>
+</div>
+<!-- FAQ Item 2 -->
+<div class="accordion-item border border-outline-variant/30 rounded-2xl overflow-hidden bg-white shadow-sm">
+<button class="w-full p-6 text-right flex justify-between items-center focus:outline-none" onclick="toggleAccordion(this)">
+<span class="font-headline-sm text-headline-sm text-navy">كيف يعمل مساعد الذكاء الاصطناعي؟</span>
+<span class="material-symbols-outlined arrow-icon transition-transform text-primary">expand_more</span>
+</button>
+<div class="accordion-content px-6 overflow-hidden max-h-0 transition-all duration-300">
+<p class="pb-6 font-body-md text-on-surface-variant">يعتمد المساعد على نماذج لغوية متطورة تم تدريبها خصيصاً على قواعد النحو العربي للمنهاج، لضمان دقة الإجابات وبساطتها.</p>
+</div>
+</div>
+<!-- FAQ Item 3 -->
+<div class="accordion-item border border-outline-variant/30 rounded-2xl overflow-hidden bg-white shadow-sm">
+<button class="w-full p-6 text-right flex justify-between items-center focus:outline-none" onclick="toggleAccordion(this)">
+<span class="font-headline-sm text-headline-sm text-navy">هل تتوفر نسخة للأجهزة اللوحية؟</span>
+<span class="material-symbols-outlined arrow-icon transition-transform text-primary">expand_more</span>
+</button>
+<div class="accordion-content px-6 overflow-hidden max-h-0 transition-all duration-300">
+<p class="pb-6 font-body-md text-on-surface-variant">نعم، تصميم التطبيق متجاوب تماماً ويعمل بكفاءة عالية على الهواتف الذكية والأجهزة اللوحية (Tablets).</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 bg-primary relative overflow-hidden">
+<div class="max-w-[1200px] mx-auto px-margin-desktop text-center relative z-10">
+<h2 class="font-display-lg text-display-lg text-white mb-6">ابدأ رحلة التعلم اليوم</h2>
+<p class="text-white/80 text-xl mb-12 max-w-2xl mx-auto">انضم إلى آلاف الطلاب الذين غيروا نظرتهم لقواعد اللغة العربية مع سهل.</p>
+<div class="flex flex-wrap justify-center gap-6">
+<button class="bg-white text-primary px-10 py-5 rounded-full font-bold shadow-xl hover:scale-105 transition-transform flex items-center gap-3">
+<span class="material-symbols-outlined">download</span>
+                    متوفر على App Store
+                </button>
+<button class="bg-navy text-white px-10 py-5 rounded-full font-bold shadow-xl hover:scale-105 transition-transform flex items-center gap-3">
+<span class="material-symbols-outlined">download</span>
+                    متوفر على Play Store
+                </button>
+</div>
+</div>
+<!-- Background Decorative Blobs -->
+<div class="absolute top-0 right-0 w-96 h-96 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl"></div>
+<div class="absolute bottom-0 left-0 w-64 h-64 bg-navy/20 rounded-full translate-y-1/2 -translate-x-1/2 blur-2xl"></div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-navy w-full py-12 border-t border-white/10 flex flex-col items-center text-center px-margin-mobile gap-8">
+<div class="max-w-[1200px] w-full grid grid-cols-1 md:grid-cols-3 gap-12 text-right">
+<div>
+<span class="font-headline-sm text-headline-sm text-primary block mb-6">سهل - Sahl</span>
+<p class="text-white/70 font-body-md text-body-md max-w-xs">
+                مستقبلك في تعلم اللغة العربية يبدأ هنا. بساطة، ذكاء، وإتقان.
+            </p>
+</div>
+<div>
+<span class="text-white font-bold mb-6 block">روابط سريعة</span>
+<ul class="space-y-4">
+<li><a class="text-white/60 hover:text-primary transition-colors font-body-md text-body-md" href="#">الخصوصية</a></li>
+<li><a class="text-white/60 hover:text-primary transition-colors font-body-md text-body-md" href="#">الشروط</a></li>
+<li><a class="text-white/60 hover:text-primary transition-colors font-body-md text-body-md" href="#">تواصل معنا</a></li>
+</ul>
+</div>
+<div>
+<span class="text-white font-bold mb-6 block">عن المطور</span>
+<div class="flex items-center gap-4 mb-4">
+<div class="w-12 h-12 rounded-lg overflow-hidden bg-white p-1">
+<img alt="Badee Logo" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9Jfy9qVDMzaCvXsulHSLs9IY0L-0JvRqQp9Wj9U16H2W270DSWlputeTG3HwriejlKzBRcYDU7YNMzUUaIiAIpmcH-L_RYXaVTYLnBVlgbS21w_bR3VegYAolgADoSqvfq-We9akfWkrifgI1PbqOptF8MgRfRAwh1JIg0EBSSY3B7BqY2eejN3iU3srASX_obwTyHqSugjkgFvFKM618iXH4epPHGNgDLr-AvliRDozPxKJYJPAuYtk83MN3mxYzTVnsle2H7S0"/>
+</div>
+<div class="text-right">
+<p class="text-white font-medium">محمد سليمان</p>
+<p class="text-white/60 text-sm">مطور المشروع</p>
+</div>
+</div>
+<p class="text-white/70 font-body-md text-body-md">تحت إشراف برنامج بديع للذكاء الاصطناعي للطلاب</p>
+</div>
+</div>
+<div class="mt-12 pt-8 border-t border-white/10 w-full">
+<p class="text-white/60 font-body-md text-body-md">
+            © 2024 Sahl - Mohammad Suliman. Powered by Badee AI.
+        </p>
+</div>
+</footer>
+<!-- Floating AI Bot Button -->
+<div class="fixed bottom-8 left-8 z-[100]">
+<button class="w-16 h-16 bg-primary text-white rounded-full shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all group">
+<span class="material-symbols-outlined text-3xl group-hover:rotate-12 transition-transform" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+<div class="absolute right-full mr-4 bg-navy text-white py-2 px-4 rounded-xl shadow-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none border border-white/10">
+            أهلاً! كيف يمكنني مساعدتك اليوم؟
+        </div>
+</button>
+</div>
+<script>
+    function toggleAccordion(button) {
+        const item = button.parentElement;
+        const content = button.nextElementSibling;
+        const arrow = button.querySelector('.arrow-icon');
+        const isActive = item.classList.contains('active');
+        
+        // Close all items
+        document.querySelectorAll('.accordion-item').forEach(el => {
+            el.classList.remove('active');
+            el.querySelector('.accordion-content').style.maxHeight = '0';
+            el.querySelector('.arrow-icon').style.transform = 'rotate(0deg)';
+        });
+        
+        // Open clicked item if it wasn't active
+        if (!isActive) {
+            item.classList.add('active');
+            content.style.maxHeight = content.scrollHeight + 'px';
+            arrow.style.transform = 'rotate(180deg)';
+        }
+    }
+
+    // Add scroll behavior for header
+    window.addEventListener('scroll', () => {
+        const header = document.querySelector('header');
+        if (window.scrollY > 20) {
+            header.classList.add('bg-white/95', 'shadow-md');
+        } else {
+            header.classList.remove('bg-white/95', 'shadow-md');
+        }
+    });
+</script>
+</body></html>
